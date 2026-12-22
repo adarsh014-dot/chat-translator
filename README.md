@@ -30,6 +30,14 @@ python translator.pyw
 
 On Windows you can also double-click `translator.pyw` (or make a shortcut with `pythonw.exe` so no console window opens).
 
+## Tests
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+GitHub Actions runs these tests on every push and pull request.
+
 ## How it works
 
 - Uses the public Google Translate endpoint (`clients5.google.com/translate_a/t`).
